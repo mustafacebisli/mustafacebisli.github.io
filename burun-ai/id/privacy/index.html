@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — Kebijakan Privasi</title>
+    <meta name="description" content="Kebijakan privasi Burun AI. Foto tidak disimpan di server kami; hasil tetap di ponselmu." />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../id/">Dukungan</a>
+        <a href="../../id/privacy/">Privasi</a>
+        <a href="../../id/terms/">Ketentuan</a>
+      </nav>
+      <p class="note">Ini adalah terjemahan dari versi bahasa Inggris. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
+      <h1>Kebijakan Privasi</h1>
+      <p class="meta">Terakhir diperbarui: 12 Desember 2026 · Burun AI</p>
+      <p>Kebijakan ini menjelaskan data apa yang diproses oleh aplikasi iOS Burun AI, untuk apa, dan bagaimana. Kami tidak memintamu membuat akun atau memberikan nama, e-mail, atau nomor telepon.</p>
+
+      <h2>1. Foto</h2>
+      <ul>
+        <li>Saat kamu membuat pratinjau, foto wajah yang kamu pilih dikirim melalui koneksi terenkripsi ke server kami (Google Firebase, Eropa) lalu diteruskan ke eachlabs, layanan AI yang membuat gambar menggunakan model pengeditan gambar dari Google.</li>
+        <li>Foto yang diunggah ke eachlabs dihapus dalam 1 jam. Kami tidak menyimpan fotomu di server kami, tidak menggunakannya untuk melatih model AI, dan tidak membagikannya kepada pihak lain.</li>
+        <li>Pratinjau dan riwayat kamu hanya disimpan di ponselmu. Hasil hanya masuk ke galeri fotomu jika kamu menyimpannya, dan hanya masuk ke aplikasi lain jika kamu membagikannya.</li>
+        <li>Kami hanya mengakses galeri fotomu sejauh yang kamu izinkan (untuk memilih foto dan menyimpan hasil).</li>
+      </ul>
+
+      <h2>2. ID anonim dan dompet token</h2>
+      <ul>
+        <li>Aplikasi memberimu ID pengguna acak dan anonim melalui Firebase Authentication.</li>
+        <li>Terkait dengan ID ini, Firebase Firestore menyimpan saldo token, riwayat token, jumlah pratinjau harian, dan status langgananmu. Untuk mencegah penyalahgunaan, log server berisi ID, waktu, dan hasil setiap permintaan (tidak pernah fotonya).</li>
+        <li>Firebase App Check (Apple App Attest) memastikan bahwa permintaan berasal dari aplikasi Burun AI yang asli.</li>
+      </ul>
+
+      <h2>3. Pembelian</h2>
+      <p>Pembayaran ditangani oleh Apple; kami tidak pernah melihat detail kartumu. Untuk mengelola status langganan, RevenueCat memproses ID anonim dan detail pembelianmu (produk, tanggal, negara, harga).</p>
+
+      <h2>4. Analitik penggunaan</h2>
+      <p>Untuk meningkatkan aplikasi, Firebase Analytics (Google Analytics) mencatat, bersama ID anonimmu, layar mana yang digunakan, jawabanmu di langkah perkenalan (misalnya jenis kelamin dan gaya hidung pilihan), pengaturan bahasa, langkah pembelian, dan perkiraan lokasi yang diperoleh dari alamat IP (tingkat negara/kota). Tidak ada foto, nama, atau e-mail yang disertakan. Firebase Remote Config digunakan untuk pengaturan jarak jauh.</p>
+      <p>Kami tidak menampilkan iklan, tidak mengumpulkan pengenal iklan (IDFA), dan tidak melacakmu di aplikasi atau situs web lain.</p>
+
+      <h2>5. Penyedia layanan</h2>
+      <ul>
+        <li>Google Firebase (server, identitas, database, analitik, App Check, Remote Config)</li>
+        <li>eachlabs (pembuatan gambar dengan AI)</li>
+        <li>RevenueCat (pengelolaan langganan)</li>
+        <li>Apple (pembayaran, App Attest)</li>
+      </ul>
+      <p>Penyedia ini dapat memproses data di server di luar negaramu. Kami tidak menjual datamu.</p>
+
+      <h2>6. Penyimpanan dan penghapusan</h2>
+      <ul>
+        <li>Kamu bisa menghapus hasil dari riwayat di aplikasi; menghapus aplikasi akan menghapus semua data di ponselmu.</li>
+        <li>Untuk menghapus data anonimmu di server (dompet token dan catatan penggunaan), kirim e-mail ke <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>; kami menyelesaikan permintaan dalam 30 hari.</li>
+      </ul>
+
+      <h2>7. Anak-anak</h2>
+      <p>Burun AI tidak ditujukan untuk siapa pun yang berusia di bawah 18 tahun. Jangan mengunggah foto anak di bawah umur.</p>
+
+      <h2>8. Perubahan dan kontak</h2>
+      <p>Saat memperbarui kebijakan ini, kami mengubah tanggal di halaman ini. Pertanyaan: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>Kontak: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">Bahasa</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id" aria-current="page">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — プライバシーポリシー</title>
+    <meta name="description" content="Burun AI のプライバシーポリシー。写真はサーバーに保存されず、結果はスマートフォンにのみ残ります。" />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../ja/">サポート</a>
+        <a href="../../ja/privacy/">プライバシー</a>
+        <a href="../../ja/terms/">利用規約</a>
+      </nav>
+      <p class="note">本ページは英語版の翻訳です。内容に相違がある場合は、英語版が優先されます。</p>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">最終更新日：2026年12月12日 · Burun AI</p>
+      <p>本ポリシーは、Burun AI iOS アプリがどのようなデータを、なぜ、どのように処理するかを説明するものです。アカウントの作成や、氏名、メールアドレス、電話番号の入力をお願いすることはありません。</p>
+
+      <h2>1. 写真</h2>
+      <ul>
+        <li>プレビューを作成すると、選択した顔写真は暗号化された通信で当社のサーバー（Google Firebase、ヨーロッパ）に送信され、Google の画像編集モデルを使って画像を生成する AI サービス eachlabs に渡されます。</li>
+        <li>eachlabs にアップロードされた写真は1時間以内に削除されます。当社は写真をサーバーに保存せず、AI モデルの学習に使用せず、第三者と共有することもありません。</li>
+        <li>プレビューと履歴はお使いのスマートフォンにのみ保存されます。結果は、保存したときにのみ写真ライブラリに、共有したときにのみ他のアプリに送られます。</li>
+        <li>写真ライブラリへのアクセスは、許可された範囲（写真の選択と結果の保存）に限られます。</li>
+      </ul>
+
+      <h2>2. 匿名 ID とトークンウォレット</h2>
+      <ul>
+        <li>アプリは Firebase Authentication を通じて、ランダムな匿名ユーザー ID を割り当てます。</li>
+        <li>この ID にひも付けて、Firebase Firestore にトークン残高、トークン履歴、1日のプレビュー回数、サブスクリプションの状態が保存されます。不正利用を防ぐため、サーバーログには各リクエストの ID、日時、結果が記録されます（写真は含まれません）。</li>
+        <li>Firebase App Check（Apple App Attest）により、リクエストが正規の Burun AI アプリから送信されたものであることを確認します。</li>
+      </ul>
+
+      <h2>3. 購入</h2>
+      <p>お支払いは Apple が処理し、当社がカード情報を目にすることはありません。サブスクリプションの状態を管理するため、RevenueCat が匿名 ID と購入情報（商品、日付、国、価格）を処理します。</p>
+
+      <h2>4. 利用状況の分析</h2>
+      <p>アプリの改善のため、Firebase Analytics（Google Analytics）は匿名 ID とともに、使用された画面、導入ステップでの回答（性別や希望する鼻のスタイルなど）、言語設定、購入の各ステップ、IP アドレスから推定されるおおよその位置情報（国・都市レベル）を記録します。写真、氏名、メールアドレスは含まれません。リモート設定には Firebase Remote Config を使用しています。</p>
+      <p>広告は表示せず、広告識別子（IDFA）を収集せず、他のアプリやウェブサイトをまたいでユーザーをトラッキングすることもありません。</p>
+
+      <h2>5. サービス提供者</h2>
+      <ul>
+        <li>Google Firebase（サーバー、認証、データベース、分析、App Check、Remote Config）</li>
+        <li>eachlabs（AI 画像生成）</li>
+        <li>RevenueCat（サブスクリプション管理）</li>
+        <li>Apple（決済、App Attest）</li>
+      </ul>
+      <p>これらの提供者は、お住まいの国以外にあるサーバーでデータを処理する場合があります。当社がお客様のデータを販売することはありません。</p>
+
+      <h2>6. 保存期間と削除</h2>
+      <ul>
+        <li>アプリ内で履歴から結果を削除できます。アプリを削除すると、スマートフォン上のすべてのデータが消去されます。</li>
+        <li>サーバー上の匿名データ（トークンウォレットと利用記録）の削除をご希望の場合は、<a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a> までご連絡ください。30日以内に対応いたします。</li>
+      </ul>
+
+      <h2>7. 子ども</h2>
+      <p>Burun AI は18歳未満の方を対象としていません。未成年者の写真はアップロードしないでください。</p>
+
+      <h2>8. 変更とお問い合わせ</h2>
+      <p>本ポリシーを更新した場合は、このページの日付を変更します。お問い合わせ：<a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>お問い合わせ: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">言語</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja" aria-current="page">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

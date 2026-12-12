@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — Chính sách quyền riêng tư</title>
+    <meta name="description" content="Chính sách quyền riêng tư của Burun AI. Ảnh không được lưu trên máy chủ; kết quả chỉ ở trên điện thoại của bạn." />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../vi/">Hỗ trợ</a>
+        <a href="../../vi/privacy/">Quyền riêng tư</a>
+        <a href="../../vi/terms/">Điều khoản</a>
+      </nav>
+      <p class="note">Đây là bản dịch của phiên bản tiếng Anh. Nếu các phiên bản có khác biệt, phiên bản tiếng Anh sẽ được áp dụng.</p>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="meta">Cập nhật lần cuối: 12 tháng 12 năm 2026 · Burun AI</p>
+      <p>Chính sách này giải thích ứng dụng iOS Burun AI xử lý những dữ liệu nào, vì sao và như thế nào. Chúng tôi không yêu cầu bạn tạo tài khoản hay cung cấp tên, e-mail hoặc số điện thoại.</p>
+
+      <h2>1. Ảnh</h2>
+      <ul>
+        <li>Khi bạn tạo bản xem trước, ảnh khuôn mặt bạn chọn được gửi qua kết nối mã hóa đến máy chủ của chúng tôi (Google Firebase, châu Âu) và chuyển tiếp đến eachlabs, dịch vụ AI tạo hình ảnh bằng mô hình chỉnh sửa ảnh của Google.</li>
+        <li>Ảnh tải lên eachlabs được xóa trong vòng 1 giờ. Chúng tôi không lưu ảnh của bạn trên máy chủ, không dùng chúng để huấn luyện mô hình AI và không chia sẻ chúng với bất kỳ ai khác.</li>
+        <li>Bản xem trước và lịch sử của bạn chỉ được lưu trên điện thoại. Kết quả chỉ được đưa vào thư viện ảnh khi bạn lưu, và chỉ được gửi sang ứng dụng khác khi bạn chia sẻ.</li>
+        <li>Chúng tôi chỉ truy cập thư viện ảnh trong phạm vi bạn cho phép (để chọn ảnh và lưu kết quả).</li>
+      </ul>
+
+      <h2>2. ID ẩn danh và ví token</h2>
+      <ul>
+        <li>Ứng dụng cấp cho bạn một ID người dùng ngẫu nhiên, ẩn danh thông qua Firebase Authentication.</li>
+        <li>Gắn với ID này, Firebase Firestore lưu số dư token, lịch sử token, số bản xem trước mỗi ngày và trạng thái gói đăng ký của bạn. Để ngăn chặn lạm dụng, nhật ký máy chủ ghi lại ID, thời gian và kết quả của từng yêu cầu (không bao giờ ghi lại ảnh).</li>
+        <li>Firebase App Check (Apple App Attest) xác minh rằng các yêu cầu đến từ ứng dụng Burun AI chính hãng.</li>
+      </ul>
+
+      <h2>3. Mua hàng</h2>
+      <p>Việc thanh toán do Apple xử lý; chúng tôi không bao giờ thấy thông tin thẻ của bạn. Để quản lý trạng thái gói đăng ký, RevenueCat xử lý ID ẩn danh và thông tin mua hàng của bạn (sản phẩm, ngày, quốc gia, giá).</p>
+
+      <h2>4. Phân tích sử dụng</h2>
+      <p>Để cải thiện ứng dụng, Firebase Analytics (Google Analytics) ghi lại, cùng với ID ẩn danh của bạn, những màn hình được sử dụng, câu trả lời của bạn ở các bước giới thiệu (ví dụ: giới tính và kiểu mũi yêu thích), cài đặt ngôn ngữ, các bước mua hàng và vị trí gần đúng suy ra từ địa chỉ IP của bạn (ở cấp quốc gia/thành phố). Không bao gồm ảnh, tên hay e-mail. Firebase Remote Config được dùng cho cài đặt từ xa.</p>
+      <p>Chúng tôi không hiển thị quảng cáo, không thu thập mã định danh quảng cáo (IDFA) và không theo dõi bạn trên các ứng dụng hoặc trang web khác.</p>
+
+      <h2>5. Nhà cung cấp dịch vụ</h2>
+      <ul>
+        <li>Google Firebase (máy chủ, định danh, cơ sở dữ liệu, phân tích, App Check, Remote Config)</li>
+        <li>eachlabs (tạo ảnh bằng AI)</li>
+        <li>RevenueCat (quản lý gói đăng ký)</li>
+        <li>Apple (thanh toán, App Attest)</li>
+      </ul>
+      <p>Các nhà cung cấp này có thể xử lý dữ liệu trên máy chủ bên ngoài quốc gia của bạn. Chúng tôi không bán dữ liệu của bạn.</p>
+
+      <h2>6. Lưu giữ và xóa</h2>
+      <ul>
+        <li>Bạn có thể xóa kết quả khỏi lịch sử trong ứng dụng; xóa ứng dụng sẽ xóa toàn bộ dữ liệu trên điện thoại của bạn.</li>
+        <li>Để yêu cầu xóa dữ liệu ẩn danh trên máy chủ (ví token và dữ liệu sử dụng), hãy viết thư đến <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>; chúng tôi hoàn tất yêu cầu trong vòng 30 ngày.</li>
+      </ul>
+
+      <h2>7. Trẻ em</h2>
+      <p>Burun AI không dành cho người dưới 18 tuổi. Vui lòng không tải lên ảnh của trẻ vị thành niên.</p>
+
+      <h2>8. Thay đổi và liên hệ</h2>
+      <p>Khi cập nhật chính sách này, chúng tôi sẽ thay đổi ngày trên trang này. Câu hỏi: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>Liên hệ: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">Ngôn ngữ</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi" aria-current="page">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — Gizlilik Politikası</title>
+    <meta name="description" content="Burun AI gizlilik politikası. Fotoğraflar sunucuda saklanmaz, sonuçlar yalnızca telefonda kalır." />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../tr/">Destek</a>
+        <a href="../../tr/privacy/">Gizlilik</a>
+        <a href="../../tr/terms/">Koşullar</a>
+      </nav>
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: 12 Aralık 2026 · Burun AI</p>
+      <p>Bu politika, Burun AI iOS uygulamasının hangi verileri, neden ve nasıl işlediğini açıklar. Hesap açmanı, adını, e-postanı ya da telefon numaranı istemiyoruz.</p>
+
+      <h2>1. Fotoğraflar</h2>
+      <ul>
+        <li>Önizleme oluşturduğunda seçtiğin yüz fotoğrafı şifreli bağlantıyla sunucumuza (Google Firebase, Avrupa) gönderilir ve görseli üreten yapay zekâ hizmeti eachlabs’a iletilir. eachlabs görseli Google’ın görsel düzenleme modeliyle üretir.</li>
+        <li>eachlabs’a yüklenen fotoğraflar en geç 1 saat sonra silinir. Fotoğraflarını sunucularımızda saklamıyor, yapay zekâ modeli eğitmek için kullanmıyor ve kimseyle paylaşmıyoruz.</li>
+        <li>Önizleme sonuçların ve geçmişin yalnızca telefonunda saklanır. Bir sonucu kaydettiğinde galerine, paylaştığında seçtiğin uygulamaya gider.</li>
+        <li>Galerine yalnızca senin izin verdiğin ölçüde erişiriz (fotoğraf seçmek ve sonucu kaydetmek için).</li>
+      </ul>
+
+      <h2>2. Anonim kimlik ve jeton cüzdanı</h2>
+      <ul>
+        <li>Uygulama, Firebase Authentication ile sana rastgele, anonim bir kullanıcı kimliği verir.</li>
+        <li>Bu kimliğe bağlı olarak Firebase Firestore’da jeton bakiyen, jeton hareketlerin, günlük önizleme sayın ve abonelik durumun tutulur. Kötüye kullanımı önlemek için sunucu kayıtlarında kimlik, işlem zamanı ve sonucu (fotoğraf olmadan) bulunur.</li>
+        <li>Firebase App Check (Apple App Attest), isteklerin gerçek Burun AI uygulamasından geldiğini doğrular.</li>
+      </ul>
+
+      <h2>3. Satın almalar</h2>
+      <p>Ödemeler Apple tarafından alınır; kart bilgilerini görmeyiz. Abonelik durumunu yönetmek için RevenueCat hizmeti, anonim kimliğini ve satın alma bilgilerini (ürün, tarih, ülke, fiyat) işler.</p>
+
+      <h2>4. Kullanım analizi</h2>
+      <p>Uygulamayı iyileştirmek için Firebase Analytics (Google Analytics) ile hangi ekranların kullanıldığını, tanıtım adımlarındaki cevaplarını (ör. cinsiyet ve burun stili tercihi), dil ayarını, satın alma adımlarını ve IP adresinden türetilen yaklaşık konumu (ülke/şehir düzeyinde) anonim kimliğinle birlikte kaydederiz. Bu verilere fotoğraf, ad ya da e-posta girmez. Uzak ayarlar için Firebase Remote Config kullanılır.</p>
+      <p>Reklam göstermiyor, reklam kimliğini (IDFA) toplamıyor ve seni başka uygulama ya da sitelerde takip etmiyoruz.</p>
+
+      <h2>5. Hizmet sağlayıcılar</h2>
+      <ul>
+        <li>Google Firebase (sunucu, kimlik, veritabanı, analiz, App Check, Remote Config)</li>
+        <li>eachlabs (yapay zekâ ile görsel üretimi)</li>
+        <li>RevenueCat (abonelik yönetimi)</li>
+        <li>Apple (ödeme, App Attest)</li>
+      </ul>
+      <p>Bu sağlayıcılar verileri yurt dışındaki sunucularda işleyebilir. Verilerini satmıyoruz.</p>
+
+      <h2>6. Saklama ve silme</h2>
+      <ul>
+        <li>Geçmişteki sonuçları uygulama içinden silebilirsin; uygulamayı sildiğinde telefondaki tüm veriler silinir.</li>
+        <li>Sunucudaki anonim verilerinin (jeton cüzdanı ve kullanım kayıtları) silinmesini istersen <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20veri%20silme">butgetofinans@gmail.com</a> adresine yaz; talebini 30 gün içinde yerine getiririz.</li>
+      </ul>
+
+      <h2>7. Çocuklar</h2>
+      <p>Burun AI 18 yaşından küçüklere yönelik değildir. Reşit olmayanların fotoğraflarını yüklememeni rica ederiz.</p>
+
+      <h2>8. Değişiklikler ve iletişim</h2>
+      <p>Bu politikayı güncellediğimizde tarihini bu sayfada değiştiririz. Soruların için: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>İletişim: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">Dil</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr" aria-current="page">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — গোপনীয়তা নীতি</title>
+    <meta name="description" content="Burun AI-এর গোপনীয়তা নীতি। ছবি আমাদের সার্ভারে সংরক্ষণ করা হয় না; ফলাফল আপনার ফোনেই থাকে।" />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../bn/">সহায়তা</a>
+        <a href="../../bn/privacy/">গোপনীয়তা</a>
+        <a href="../../bn/terms/">শর্তাবলি</a>
+      </nav>
+      <p class="note">এটি ইংরেজি সংস্করণের অনুবাদ। দুই সংস্করণের মধ্যে পার্থক্য থাকলে ইংরেজি সংস্করণই প্রযোজ্য হবে।</p>
+      <h1>গোপনীয়তা নীতি</h1>
+      <p class="meta">সর্বশেষ আপডেট: 12 ডিসেম্বর 2026 · Burun AI</p>
+      <p>এই নীতিতে ব্যাখ্যা করা হয়েছে Burun AI iOS অ্যাপ কোন ডেটা প্রসেস করে, কেন এবং কীভাবে। আমরা আপনাকে অ্যাকাউন্ট খুলতে বা নাম, ই-মেইল বা ফোন নম্বর দিতে বলি না।</p>
+
+      <h2>1. ছবি</h2>
+      <ul>
+        <li>আপনি যখন প্রিভিউ তৈরি করেন, তখন আপনার বেছে নেওয়া মুখের ছবি এনক্রিপ্ট করা সংযোগের মাধ্যমে আমাদের সার্ভারে (Google Firebase, ইউরোপ) পাঠানো হয় এবং eachlabs-এর কাছে দেওয়া হয়; eachlabs হলো সেই AI সেবা যা Google-এর ছবি-সম্পাদনা মডেল ব্যবহার করে ছবি তৈরি করে।</li>
+        <li>eachlabs-এ আপলোড করা ছবি 1 ঘণ্টার মধ্যে মুছে ফেলা হয়। আমরা আপনার ছবি আমাদের সার্ভারে সংরক্ষণ করি না, AI মডেল প্রশিক্ষণে ব্যবহার করি না এবং অন্য কারও সঙ্গে শেয়ার করি না।</li>
+        <li>আপনার প্রিভিউ ও হিস্ট্রি শুধু আপনার ফোনে সংরক্ষিত থাকে। কোনো ফলাফল আপনার ফটো লাইব্রেরিতে যায় কেবল তখনই যখন আপনি সেটি সেভ করেন, আর অন্য অ্যাপে যায় কেবল তখনই যখন আপনি সেটি শেয়ার করেন।</li>
+        <li>আমরা আপনার ফটো লাইব্রেরিতে কেবল ততটুকুই অ্যাক্সেস করি যতটুকু আপনি অনুমতি দেন (ছবি বাছাই ও ফলাফল সেভ করার জন্য)।</li>
+      </ul>
+
+      <h2>2. বেনামি ID ও টোকেন ওয়ালেট</h2>
+      <ul>
+        <li>অ্যাপটি Firebase Authentication-এর মাধ্যমে আপনাকে একটি র‍্যান্ডম, বেনামি ইউজার ID দেয়।</li>
+        <li>এই ID-এর সঙ্গে যুক্ত করে Firebase Firestore আপনার টোকেন ব্যালান্স, টোকেন হিস্ট্রি, দৈনিক প্রিভিউয়ের সংখ্যা ও সাবস্ক্রিপশনের অবস্থা সংরক্ষণ করে। অপব্যবহার ঠেকাতে সার্ভার লগে প্রতিটি অনুরোধের ID, সময় ও ফলাফল থাকে (ছবি কখনোই নয়)।</li>
+        <li>Firebase App Check (Apple App Attest) যাচাই করে যে অনুরোধগুলো আসল Burun AI অ্যাপ থেকেই আসছে।</li>
+      </ul>
+
+      <h2>3. কেনাকাটা</h2>
+      <p>পেমেন্ট Apple পরিচালনা করে; আমরা কখনো আপনার কার্ডের তথ্য দেখি না। সাবস্ক্রিপশনের অবস্থা পরিচালনার জন্য RevenueCat আপনার বেনামি ID ও কেনাকাটার তথ্য (প্রোডাক্ট, তারিখ, দেশ, দাম) প্রসেস করে।</p>
+
+      <h2>4. ব্যবহারের পরিসংখ্যান</h2>
+      <p>অ্যাপটি উন্নত করতে Firebase Analytics (Google Analytics) আপনার বেনামি ID-সহ রেকর্ড করে কোন স্ক্রিন ব্যবহার হচ্ছে, শুরুর ধাপগুলোতে আপনার উত্তর (যেমন লিঙ্গ ও পছন্দের নাকের স্টাইল), আপনার ভাষার সেটিং, কেনাকাটার ধাপ এবং আপনার IP ঠিকানা থেকে অনুমান করা আনুমানিক অবস্থান (দেশ/শহর পর্যায়ে)। এতে কোনো ছবি, নাম বা ই-মেইল থাকে না। রিমোট সেটিংসের জন্য Firebase Remote Config ব্যবহার করা হয়।</p>
+      <p>আমরা কোনো বিজ্ঞাপন দেখাই না, বিজ্ঞাপন শনাক্তকারী (IDFA) সংগ্রহ করি না এবং অন্য অ্যাপ বা ওয়েবসাইটে আপনাকে ট্র্যাক করি না।</p>
+
+      <h2>5. সেবা প্রদানকারী</h2>
+      <ul>
+        <li>Google Firebase (সার্ভার, পরিচয়, ডেটাবেস, অ্যানালিটিক্স, App Check, Remote Config)</li>
+        <li>eachlabs (AI দিয়ে ছবি তৈরি)</li>
+        <li>RevenueCat (সাবস্ক্রিপশন পরিচালনা)</li>
+        <li>Apple (পেমেন্ট, App Attest)</li>
+      </ul>
+      <p>এই প্রদানকারীরা আপনার দেশের বাইরের সার্ভারে ডেটা প্রসেস করতে পারে। আমরা আপনার ডেটা বিক্রি করি না।</p>
+
+      <h2>6. সংরক্ষণ ও মুছে ফেলা</h2>
+      <ul>
+        <li>আপনি অ্যাপে আপনার হিস্ট্রি থেকে ফলাফল মুছতে পারেন; অ্যাপটি ডিলিট করলে আপনার ফোনের সব ডেটা মুছে যায়।</li>
+        <li>সার্ভারে থাকা আপনার বেনামি ডেটা (টোকেন ওয়ালেট ও ব্যবহারের রেকর্ড) মুছে ফেলতে <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>-এ লিখুন; আমরা 30 দিনের মধ্যে অনুরোধ সম্পন্ন করি।</li>
+      </ul>
+
+      <h2>7. শিশু</h2>
+      <p>Burun AI 18 বছরের কম বয়সী কারও জন্য নয়। অনুগ্রহ করে অপ্রাপ্তবয়স্কদের ছবি আপলোড করবেন না।</p>
+
+      <h2>8. পরিবর্তন ও যোগাযোগ</h2>
+      <p>এই নীতি আপডেট করলে আমরা এই পেজের তারিখ বদলে দিই। প্রশ্ন: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>যোগাযোগ: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">ভাষা</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn" aria-current="page">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

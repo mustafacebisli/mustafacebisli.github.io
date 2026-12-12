@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — Política de privacidad</title>
+    <meta name="description" content="Política de privacidad de Burun AI. Las fotos no se guardan en nuestros servidores; los resultados se quedan en tu teléfono." />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../es/">Soporte</a>
+        <a href="../../es/privacy/">Privacidad</a>
+        <a href="../../es/terms/">Condiciones</a>
+      </nav>
+      <p class="note">Esta es una traducción de la versión en inglés. Si las versiones difieren, prevalece la versión en inglés.</p>
+      <h1>Política de privacidad</h1>
+      <p class="meta">Última actualización: 12 de diciembre de 2026 · Burun AI</p>
+      <p>Esta política explica qué datos trata la app de iOS Burun AI, por qué y cómo. No te pedimos que crees una cuenta ni que nos des tu nombre, correo electrónico o número de teléfono.</p>
+
+      <h2>1. Fotos</h2>
+      <ul>
+        <li>Cuando creas una vista previa, la foto de tu cara que eliges se envía mediante una conexión cifrada a nuestro servidor (Google Firebase, Europa) y se pasa a eachlabs, el servicio de IA que genera la imagen con el modelo de edición de imágenes de Google.</li>
+        <li>Las fotos subidas a eachlabs se eliminan en un plazo de 1 hora. No almacenamos tus fotos en nuestros servidores, no las usamos para entrenar modelos de IA ni las compartimos con nadie más.</li>
+        <li>Tus vistas previas y tu historial se guardan solo en tu teléfono. Un resultado solo llega a tu fototeca si lo guardas, y a otra app solo si lo compartes.</li>
+        <li>Accedemos a tu fototeca solo en la medida en que lo permitas (para elegir fotos y guardar resultados).</li>
+      </ul>
+
+      <h2>2. ID anónimo y monedero de fichas</h2>
+      <ul>
+        <li>La app te asigna un ID de usuario aleatorio y anónimo mediante Firebase Authentication.</li>
+        <li>Vinculado a este ID, Firebase Firestore almacena tu saldo de fichas, tu historial de fichas, tu número de vistas previas diarias y el estado de tu suscripción. Para evitar abusos, los registros del servidor contienen el ID, la hora y el resultado de cada solicitud (nunca la foto).</li>
+        <li>Firebase App Check (Apple App Attest) verifica que las solicitudes procedan de la app Burun AI auténtica.</li>
+      </ul>
+
+      <h2>3. Compras</h2>
+      <p>Los pagos los gestiona Apple; nunca vemos los datos de tu tarjeta. Para gestionar el estado de la suscripción, RevenueCat trata tu ID anónimo y los detalles de la compra (producto, fecha, país, precio).</p>
+
+      <h2>4. Análisis de uso</h2>
+      <p>Para mejorar la app, Firebase Analytics (Google Analytics) registra, con tu ID anónimo, qué pantallas se usan, tus respuestas en los pasos de introducción (p. ej., género y estilo de nariz preferido), tu ajuste de idioma, los pasos de compra y una ubicación aproximada derivada de tu dirección IP (a nivel de país/ciudad). No se incluyen fotos, nombres ni correos electrónicos. Firebase Remote Config se usa para ajustes remotos.</p>
+      <p>No mostramos anuncios, no recopilamos el identificador de publicidad (IDFA) y no te rastreamos en otras apps ni sitios web.</p>
+
+      <h2>5. Proveedores de servicios</h2>
+      <ul>
+        <li>Google Firebase (servidor, identidad, base de datos, análisis, App Check, Remote Config)</li>
+        <li>eachlabs (generación de imágenes con IA)</li>
+        <li>RevenueCat (gestión de suscripciones)</li>
+        <li>Apple (pagos, App Attest)</li>
+      </ul>
+      <p>Estos proveedores pueden tratar datos en servidores fuera de tu país. No vendemos tus datos.</p>
+
+      <h2>6. Conservación y eliminación</h2>
+      <ul>
+        <li>Puedes eliminar resultados de tu historial en la app; al eliminar la app se borran todos los datos de tu teléfono.</li>
+        <li>Para que eliminemos tus datos anónimos del servidor (monedero de fichas y registros de uso), escribe a <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>; atendemos las solicitudes en un plazo de 30 días.</li>
+      </ul>
+
+      <h2>7. Menores</h2>
+      <p>Burun AI no está destinada a menores de 18 años. Por favor, no subas fotos de menores.</p>
+
+      <h2>8. Cambios y contacto</h2>
+      <p>Cuando actualicemos esta política, cambiaremos la fecha de esta página. Preguntas: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>Contacto: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">Idioma</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es" aria-current="page">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

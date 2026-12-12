@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — سياسة الخصوصية</title>
+    <meta name="description" content="سياسة خصوصية Burun AI. لا تُخزَّن الصور على خوادمنا، وتبقى النتائج على هاتفك." />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../ar/">الدعم</a>
+        <a href="../../ar/privacy/">الخصوصية</a>
+        <a href="../../ar/terms/">الشروط</a>
+      </nav>
+      <p class="note">هذه ترجمة للنسخة الإنجليزية. في حال وجود اختلاف بين النسختين، تُعتمد النسخة الإنجليزية.</p>
+      <h1>سياسة الخصوصية</h1>
+      <p class="meta">آخر تحديث: 12 ديسمبر 2026 · Burun AI</p>
+      <p>توضح هذه السياسة البيانات التي يعالجها تطبيق Burun AI على iOS، ولماذا وكيف. لا نطلب منك إنشاء حساب أو تقديم اسمك أو بريدك الإلكتروني أو رقم هاتفك.</p>
+
+      <h2>1. الصور</h2>
+      <ul>
+        <li>عند إنشاء معاينة، تُرسَل صورة الوجه التي تختارها عبر اتصال مشفّر إلى خادمنا (Google Firebase، أوروبا)، ثم تُمرَّر إلى eachlabs، وهي خدمة الذكاء الاصطناعي التي تُنشئ الصورة باستخدام نموذج تحرير الصور من Google.</li>
+        <li>تُحذف الصور المرفوعة إلى eachlabs خلال ساعة واحدة. لا نخزّن صورك على خوادمنا، ولا نستخدمها لتدريب نماذج الذكاء الاصطناعي، ولا نشاركها مع أي جهة أخرى.</li>
+        <li>تُخزَّن معايناتك وسجلّك على هاتفك فقط. لا تنتقل النتيجة إلى مكتبة صورك إلا عندما تحفظها، ولا إلى تطبيق آخر إلا عندما تشاركها.</li>
+        <li>نصل إلى مكتبة صورك فقط بالقدر الذي تسمح به (لاختيار الصور وحفظ النتائج).</li>
+      </ul>
+
+      <h2>2. المعرّف المجهول ومحفظة الرموز</h2>
+      <ul>
+        <li>يمنحك التطبيق معرّف مستخدم عشوائيًا ومجهول الهوية عبر Firebase Authentication.</li>
+        <li>يخزّن Firebase Firestore، مرتبطًا بهذا المعرّف، رصيد رموزك وسجلّ الرموز وعدد المعاينات اليومية وحالة الاشتراك. ولمنع إساءة الاستخدام، تحتوي سجلات الخادم على المعرّف ووقت كل طلب ونتيجته (ولا تحتوي الصورة أبدًا).</li>
+        <li>يتحقق Firebase App Check (Apple App Attest) من أن الطلبات صادرة من تطبيق Burun AI الأصلي.</li>
+      </ul>
+
+      <h2>3. المشتريات</h2>
+      <p>تتولى Apple معالجة المدفوعات، ولا نرى بيانات بطاقتك أبدًا. ولإدارة حالة الاشتراك، يعالج RevenueCat معرّفك المجهول وتفاصيل الشراء (المنتج، التاريخ، البلد، السعر).</p>
+
+      <h2>4. تحليلات الاستخدام</h2>
+      <p>لتحسين التطبيق، يسجّل Firebase Analytics (Google Analytics)، مع معرّفك المجهول، الشاشات المستخدمة، وإجاباتك في خطوات التعريف (مثل الجنس ونمط الأنف المفضّل)، وإعداد اللغة، وخطوات الشراء، وموقعًا تقريبيًا مستنتجًا من عنوان IP (على مستوى البلد/المدينة). لا تُضمَّن أي صور أو أسماء أو عناوين بريد إلكتروني. ويُستخدم Firebase Remote Config للإعدادات عن بُعد.</p>
+      <p>لا نعرض إعلانات، ولا نجمع معرّف الإعلانات (IDFA)، ولا نتتبعك عبر التطبيقات أو المواقع الأخرى.</p>
+
+      <h2>5. مزوّدو الخدمات</h2>
+      <ul>
+        <li>Google Firebase (الخادم، الهوية، قاعدة البيانات، التحليلات، App Check، Remote Config)</li>
+        <li>eachlabs (توليد الصور بالذكاء الاصطناعي)</li>
+        <li>RevenueCat (إدارة الاشتراكات)</li>
+        <li>Apple (المدفوعات، App Attest)</li>
+      </ul>
+      <p>قد يعالج هؤلاء المزوّدون البيانات على خوادم خارج بلدك. نحن لا نبيع بياناتك.</p>
+
+      <h2>6. الاحتفاظ والحذف</h2>
+      <ul>
+        <li>يمكنك حذف النتائج من سجلّك داخل التطبيق؛ وحذف التطبيق يزيل جميع البيانات الموجودة على هاتفك.</li>
+        <li>لحذف بياناتك المجهولة على الخادم (محفظة الرموز وسجلات الاستخدام)، راسلنا على <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>؛ ونُنجز الطلبات خلال 30 يومًا.</li>
+      </ul>
+
+      <h2>7. الأطفال</h2>
+      <p>Burun AI غير مخصص لمن هم دون 18 عامًا. يُرجى عدم رفع صور القاصرين.</p>
+
+      <h2>8. التغييرات والتواصل</h2>
+      <p>عندما نحدّث هذه السياسة نغيّر التاريخ في هذه الصفحة. للأسئلة: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>تواصل معنا: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">اللغة</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar" aria-current="page">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>

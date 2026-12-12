@@ -5,6 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Burun AI — Kullanım Koşulları · Terms of Use</title>
     <meta name="description" content="Burun AI kullanım koşulları: otomatik yenilenen abonelik, jetonlar ve kullanım kuralları." />
+    <script>
+      // A visitor whose browser language is not Turkish or English goes to
+      // their own language's page. ?lang= in the URL stops it.
+      (function () {
+        if (location.search.indexOf("lang=") >= 0) return;
+        var langs = ["de", "fr", "es", "it", "pt", "nl", "sv", "nb", "da", "ru", "ar", "hi", "bn", "id", "vi", "th", "ja", "ko", "zh", "zh-Hant"];
+        var pref = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+        pref = pref.toLowerCase();
+        var base = pref.split("-")[0];
+        if (base === "tr" || base === "en") return;
+        var target = null;
+        if (base === "zh") target = /hant|-tw|-hk|-mo/.test(pref) && pref.indexOf("hans") < 0 ? "zh-Hant" : "zh";
+        else if (base === "no" || base === "nn") target = "nb";
+        else if (langs.indexOf(base) >= 0) target = base;
+        if (target) location.replace("../" + target + "/terms/");
+      })();
+    </script>
     <style>
       :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
       @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
@@ -18,10 +35,14 @@
       h3 { font-size:1rem; margin:18px 0 4px; }
       p, li { color:var(--muted); }
       p { margin:0 0 12px; }
-      ul { padding-left:20px; margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
       .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
       .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
       .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
       hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
       footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
     </style>
@@ -29,9 +50,9 @@
   <body>
     <main>
       <nav>
-        <a href="../../burun-ai/">Burun AI</a>
-        <a href="../../burun-ai/privacy/">Gizlilik · Privacy</a>
-        <a href="../../burun-ai/terms/">Koşullar · Terms</a>
+        <a href="../">Burun AI</a>
+        <a href="../privacy/">Gizlilik · Privacy</a>
+        <a href="../terms/">Koşullar · Terms</a>
         <a href="#en">English</a>
       </nav>
       <span class="lang">Türkçe</span>
@@ -123,7 +144,10 @@
       <h2>7. Changes and contact</h2>
       <p>We may update these terms; the current version is always on this page. Questions: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
 
-      <footer>İletişim · Contact: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></footer>
+      <footer>İletişim · Contact: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">Dil · Language</p>
+      <div class="langs"><a href="../tr/terms/" lang="tr">Türkçe</a> <a href="../en/terms/" lang="en">English</a> <a href="../de/terms/" lang="de">Deutsch</a> <a href="../fr/terms/" lang="fr">Français</a> <a href="../es/terms/" lang="es">Español</a> <a href="../it/terms/" lang="it">Italiano</a> <a href="../pt/terms/" lang="pt">Português (Brasil)</a> <a href="../nl/terms/" lang="nl">Nederlands</a> <a href="../sv/terms/" lang="sv">Svenska</a> <a href="../nb/terms/" lang="nb">Norsk bokmål</a> <a href="../da/terms/" lang="da">Dansk</a> <a href="../ru/terms/" lang="ru">Русский</a> <a href="../ar/terms/" lang="ar">العربية</a> <a href="../hi/terms/" lang="hi">हिन्दी</a> <a href="../bn/terms/" lang="bn">বাংলা</a> <a href="../id/terms/" lang="id">Bahasa Indonesia</a> <a href="../vi/terms/" lang="vi">Tiếng Việt</a> <a href="../th/terms/" lang="th">ไทย</a> <a href="../ja/terms/" lang="ja">日本語</a> <a href="../ko/terms/" lang="ko">한국어</a> <a href="../zh/terms/" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/terms/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
     </main>
   </body>
 </html>

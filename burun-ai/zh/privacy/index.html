@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burun AI — 隐私政策</title>
+    <meta name="description" content="Burun AI 隐私政策。照片不会存储在我们的服务器上，结果仅保留在你的手机上。" />
+    <style>
+      :root { color-scheme: light dark; --bg:#fbf7f8; --fg:#1c1214; --muted:#5d5054; --accent:#a5274d; --card:#ffffff; --line:#eadfe2; }
+      @media (prefers-color-scheme: dark) { :root { --bg:#141012; --fg:#f3eaec; --muted:#bcaeb2; --accent:#e0729a; --card:#1f191b; --line:#332a2d; } }
+      * { box-sizing: border-box; }
+      body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+      main { max-width:720px; margin:0 auto; padding:40px 20px 80px; }
+      nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:28px; font-size:.95rem; }
+      a { color:var(--accent); }
+      h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+      h2 { font-size:1.15rem; margin:28px 0 8px; }
+      h3 { font-size:1rem; margin:18px 0 4px; }
+      p, li { color:var(--muted); }
+      p { margin:0 0 12px; }
+      ul { padding-inline-start:20px; margin:0 0 12px; }
+      .meta { color:var(--muted); margin-bottom:24px; }
+      .note { font-size:.85rem; color:var(--muted); border-inline-start:3px solid var(--line); padding-inline-start:10px; margin-bottom:20px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin:16px 0; }
+      .lang { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; color:var(--accent); text-transform:uppercase; }
+      .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:.85rem; margin-top:12px; }
+      .langs a { text-decoration:none; }
+      .langs [aria-current] { color:var(--fg); font-weight:600; }
+      hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+      footer { margin-top:40px; font-size:.9rem; color:var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="../../zh/">支持</a>
+        <a href="../../zh/privacy/">隐私</a>
+        <a href="../../zh/terms/">条款</a>
+      </nav>
+      <p class="note">本页为英文版本的译文。如各版本之间存在差异，以英文版本为准。</p>
+      <h1>隐私政策</h1>
+      <p class="meta">最后更新：2026年12月12日 · Burun AI</p>
+      <p>本政策说明 Burun AI iOS App 处理哪些数据、为何处理以及如何处理。我们不会要求你创建账户，也不会要求你提供姓名、电子邮件地址或电话号码。</p>
+
+      <h2>1. 照片</h2>
+      <ul>
+        <li>当你创建预览时，你选择的面部照片会通过加密连接发送到我们的服务器（Google Firebase，欧洲），并传递给 eachlabs——一项使用 Google 图像编辑模型生成图像的 AI 服务。</li>
+        <li>上传到 eachlabs 的照片会在 1 小时内删除。我们不会在服务器上存储你的照片，不会用其训练 AI 模型，也不会与任何其他人分享。</li>
+        <li>你的预览和历史记录仅存储在你的手机上。只有在你保存时，结果才会存入你的照片图库；只有在你分享时，才会发送到其他 App。</li>
+        <li>我们仅在你允许的范围内（选择照片和保存结果）访问你的照片图库。</li>
+      </ul>
+
+      <h2>2. 匿名 ID 和代币钱包</h2>
+      <ul>
+        <li>App 通过 Firebase Authentication 为你分配一个随机的匿名用户 ID。</li>
+        <li>Firebase Firestore 会存储与此 ID 关联的代币余额、代币记录、每日预览次数和订阅状态。为防止滥用，服务器日志会记录每次请求的 ID、时间和结果（绝不包含照片）。</li>
+        <li>Firebase App Check（Apple App Attest）用于验证请求是否来自正版 Burun AI App。</li>
+      </ul>
+
+      <h2>3. 购买</h2>
+      <p>付款由 Apple 处理，我们绝不会看到你的银行卡信息。为管理订阅状态，RevenueCat 会处理你的匿名 ID 和购买信息（产品、日期、国家/地区、价格）。</p>
+
+      <h2>4. 使用情况分析</h2>
+      <p>为改进 App，Firebase Analytics（Google Analytics）会结合你的匿名 ID 记录所使用的界面、你在引导步骤中的回答（例如性别和偏好的鼻型风格）、你的语言设置、购买步骤，以及根据你的 IP 地址推算的大致位置（国家/城市级别）。其中不包含照片、姓名或电子邮件地址。远程设置使用 Firebase Remote Config。</p>
+      <p>我们不展示广告，不收集广告标识符（IDFA），也不会在其他 App 或网站中跟踪你。</p>
+
+      <h2>5. 服务提供商</h2>
+      <ul>
+        <li>Google Firebase（服务器、身份验证、数据库、分析、App Check、Remote Config）</li>
+        <li>eachlabs（AI 图像生成）</li>
+        <li>RevenueCat（订阅管理）</li>
+        <li>Apple（付款、App Attest）</li>
+      </ul>
+      <p>这些提供商可能会在你所在国家/地区以外的服务器上处理数据。我们不会出售你的数据。</p>
+
+      <h2>6. 保留与删除</h2>
+      <ul>
+        <li>你可以在 App 中从历史记录里删除结果；删除 App 会移除你手机上的所有数据。</li>
+        <li>如需删除你在服务器上的匿名数据（代币钱包和使用记录），请发送邮件至 <a href="mailto:butgetofinans@gmail.com?subject=Burun%20AI%20data%20deletion">butgetofinans@gmail.com</a>；我们会在 30 天内完成处理。</li>
+      </ul>
+
+      <h2>7. 儿童</h2>
+      <p>Burun AI 不面向未满 18 岁的用户。请勿上传未成年人的照片。</p>
+
+      <h2>8. 变更与联系方式</h2>
+      <p>我们更新本政策时，会更改本页面上的日期。如有疑问：<a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a></p>
+
+      <footer>联系我们: <a href="mailto:butgetofinans@gmail.com">butgetofinans@gmail.com</a>
+        <p class="lang" style="margin-top:20px">语言</p>
+      <div class="langs"><a href="../../tr/privacy/" lang="tr">Türkçe</a> <a href="../../en/privacy/" lang="en">English</a> <a href="../../de/privacy/" lang="de">Deutsch</a> <a href="../../fr/privacy/" lang="fr">Français</a> <a href="../../es/privacy/" lang="es">Español</a> <a href="../../it/privacy/" lang="it">Italiano</a> <a href="../../pt/privacy/" lang="pt">Português (Brasil)</a> <a href="../../nl/privacy/" lang="nl">Nederlands</a> <a href="../../sv/privacy/" lang="sv">Svenska</a> <a href="../../nb/privacy/" lang="nb">Norsk bokmål</a> <a href="../../da/privacy/" lang="da">Dansk</a> <a href="../../ru/privacy/" lang="ru">Русский</a> <a href="../../ar/privacy/" lang="ar">العربية</a> <a href="../../hi/privacy/" lang="hi">हिन्दी</a> <a href="../../bn/privacy/" lang="bn">বাংলা</a> <a href="../../id/privacy/" lang="id">Bahasa Indonesia</a> <a href="../../vi/privacy/" lang="vi">Tiếng Việt</a> <a href="../../th/privacy/" lang="th">ไทย</a> <a href="../../ja/privacy/" lang="ja">日本語</a> <a href="../../ko/privacy/" lang="ko">한국어</a> <a href="../../zh/privacy/" lang="zh-Hans" aria-current="page">简体中文</a> <a href="../../zh-Hant/privacy/" lang="zh-Hant">繁體中文</a></div>
+      </footer>
+    </main>
+  </body>
+</html>
